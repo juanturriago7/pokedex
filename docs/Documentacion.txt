@@ -1,0 +1,8 @@
+1. Instalar Node Js, GIT y VsCode
+2. Ir a esta pagina https://create-react-app.dev/docs/adding-typescript/
+3. Crear el protyecto y abrir en la carpeta
+4. Ejecutar npx create-react-app my-app --template typescript  //Cambiar el "my-app" por el nombre del proyecto
+5. Una vez creada la carpeta ejecutar npm run start
+
+Se instala npm i react-router-dom
+Se instala bootstrap npm install react-bootstrap bootstrap
