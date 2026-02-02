@@ -20,6 +20,7 @@ const Listado = () => {
       setPokemons(allPokemons);
     }
     ObtenerTodos();
+    
   });
 
 
